@@ -238,7 +238,7 @@ with tab2:
             "Quantity_In_Stock", "Reorder_Point", "Units_Below_Reorder",
             "Lead_Time_Days", "Stock_Status",
         ]
-        styled = alerts[display_cols].style.applymap(highlight_status, subset=["Stock_Status"])
+        styled = alerts[display_cols].style.map(highlight_status, subset=["Stock_Status"])
         st.dataframe(styled, use_container_width=True, hide_index=True)
 
         st.markdown("#### Reorder Urgency (by Lead Time vs Shortfall)")
